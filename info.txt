@@ -1,0 +1,63 @@
+commit: 2ea84c85f3ba54f82bc908f9f09bbd874bfdb209
+version: 1.5.1 (build 19)
+--- entitlements
+Executable=/Users/runner/work/Lumen/Lumen/build/Build/Products/Release-iphoneos/Lumen.app/Lumen
+[Dict]
+	[Key] application-identifier
+	[Value]
+		[String] com.codeymoore.lumen
+	[Key] get-task-allow
+	[Value]
+		[Bool] true
+	[Key] keychain-access-groups
+	[Value]
+		[Array]
+			[String] com.codeymoore.lumen
+--- signature
+Executable=/Users/runner/work/Lumen/Lumen/build/Build/Products/Release-iphoneos/Lumen.app/Lumen
+Identifier=com.codeymoore.lumen
+Format=app bundle with Mach-O thin (arm64)
+CodeDirectory v=20400 size=15373 flags=0x2(adhoc) hashes=470+7 location=embedded
+Signature=adhoc
+Info.plist entries=39
+TeamIdentifier=not set
+Sealed Resources version=2 rules=10 files=25
+Internal requirements count=0 size=12
+--- contents
+build/Build/Products/Release-iphoneos/Lumen.app:
+total 4760
+drwxr-xr-x   3 runner  staff       96 Dec 19 08:18 _CodeSignature
+drwxr-xr-x  11 runner  staff      352 Dec 19 08:18 .
+drwxr-xr-x@  8 runner  staff      256 Dec 19 08:17 ..
+-rw-r--r--   1 runner  staff    11274 Dec 19 08:17 AppIcon60x60@2x.png
+-rw-r--r--   1 runner  staff    14256 Dec 19 08:17 AppIcon76x76@2x~ipad.png
+-rw-r--r--   1 runner  staff   437055 Dec 19 08:17 Assets.car
+drwxr-xr-x  19 runner  staff      608 Dec 19 08:18 Frameworks
+-rw-r--r--   1 runner  staff     1898 Dec 19 08:17 Info.plist
+drwxr-xr-x   5 runner  staff      160 Dec 19 08:17 LaunchScreen.storyboardc
+-rwxr-xr-x   1 runner  staff  1958288 Dec 19 08:18 Lumen
+-rw-r--r--   1 runner  staff        8 Dec 19 08:17 PkgInfo
+
+build/Build/Products/Release-iphoneos/Lumen.app/Frameworks:
+total 75752
+drwxr-xr-x  19 runner  staff       608 Dec 19 08:18 .
+drwxr-xr-x  11 runner  staff       352 Dec 19 08:18 ..
+-rwxr-xr-x   1 runner  staff    407712 Dec 19 08:18 libswiftAVFoundation.dylib
+-rwxr-xr-x   1 runner  staff  23157824 Dec 19 08:18 libswiftCore.dylib
+-rwxr-xr-x   1 runner  staff    197312 Dec 19 08:18 libswiftCoreAudio.dylib
+-rwxr-xr-x   1 runner  staff     89584 Dec 19 08:18 libswiftCoreFoundation.dylib
+-rwxr-xr-x   1 runner  staff    502576 Dec 19 08:18 libswiftCoreGraphics.dylib
+-rwxr-xr-x   1 runner  staff    106032 Dec 19 08:18 libswiftCoreImage.dylib
+-rwxr-xr-x   1 runner  staff    188640 Dec 19 08:18 libswiftCoreMedia.dylib
+-rwxr-xr-x   1 runner  staff    272736 Dec 19 08:18 libswiftDarwin.dylib
+-rwxr-xr-x   1 runner  staff   1010288 Dec 19 08:18 libswiftDispatch.dylib
+-rwxr-xr-x   1 runner  staff  10821136 Dec 19 08:18 libswiftFoundation.dylib
+-rwxr-xr-x   1 runner  staff    167504 Dec 19 08:18 libswiftMetal.dylib
+-rwxr-xr-x   1 runner  staff    155456 Dec 19 08:18 libswiftObjectiveC.dylib
+-rwxr-xr-x   1 runner  staff    202016 Dec 19 08:18 libswiftos.dylib
+-rwxr-xr-x   1 runner  staff    109264 Dec 19 08:18 libswiftQuartzCore.dylib
+-rwxr-xr-x   1 runner  staff    971904 Dec 19 08:18 libswiftsimd.dylib
+-rwxr-xr-x   1 runner  staff    397584 Dec 19 08:18 libswiftUIKit.dylib
+drwxr-xr-x   5 runner  staff       160 Dec 19 08:18 MobileVLCKit.framework
+--- min OS
+12.0
