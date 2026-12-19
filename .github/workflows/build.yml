@@ -21,7 +21,7 @@ jobs:
         with:
           fetch-depth: 0 # full history, used to count commits for the version number
 
-      # Version = <VERSION file>.<commits since VERSION last changed>, e.g. 1.4.0, 1.4.1, …
+      # Version: counts builds since VERSION last changed, in steps of 1.5, 1.5.1 … 1.5.10, then 1.6, 1.6.1 …
       # Build number = this workflow's run number, which always goes up.
       - name: Compute version
         run: |
@@ -29,9 +29,13 @@ jobs:
           SINCE=$(git log -1 --format=%H -- VERSION)
           # Commits that never build ([skip ci], or only Markdown docs changed) don't use up a number.
           PATCH=$(git rev-list --count --invert-grep --grep='\[skip ci\]' "$SINCE"..HEAD -- . ':(exclude)*.md' ':(exclude)**/*.md')
-          echo "APP_VERSION=$BASE.$PATCH" >> "$GITHUB_ENV"
+          COUNT=$PATCH
+          IFS=. read -r MAJ MIN _ <<< "$BASE"
+          MIN=$((MIN + COUNT / 11)); STEP=$((COUNT % 11))
+          if [ "$STEP" -eq 0 ]; then APP_VERSION="$MAJ.$MIN"; else APP_VERSION="$MAJ.$MIN.$STEP"; fi
+          echo "APP_VERSION=$APP_VERSION" >> "$GITHUB_ENV"
           echo "APP_BUILD=${{ github.run_number }}" >> "$GITHUB_ENV"
-          echo "Building Lumen $BASE.$PATCH (build ${{ github.run_number }})"
+          echo "Building Lumen $APP_VERSION (build ${{ github.run_number }})"
 
       # Xcode 16 still allows an iOS 12.0 deployment target.
       - name: Select Xcode 16
